@@ -391,7 +391,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "es",
-    "translation_last_attempt": "2026-12-24T02:11:31.826769+00:00",
+    "translation_last_attempt": "2026-12-24T09:09:47.308564+00:00",
     "alternate_sources": [
       {
         "source": "Voice Over Herald",
@@ -1552,7 +1552,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "es",
-    "translation_last_attempt": "2026-12-24T02:11:39.735561+00:00"
+    "translation_last_attempt": "2026-12-24T09:09:55.476712+00:00"
   },
   {
     "id": "c7e57c2539d5399f9fe6",
@@ -3164,7 +3164,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "es",
-    "translation_last_attempt": "2026-12-24T02:11:52.353485+00:00"
+    "translation_last_attempt": "2026-12-24T09:10:08.503050+00:00"
   },
   {
     "id": "db8ec85d550f160b1636",
@@ -9081,7 +9081,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "es",
-    "translation_last_attempt": "2026-12-24T02:12:09.090103+00:00"
+    "translation_last_attempt": "2026-12-24T09:10:25.995241+00:00"
   },
   {
     "id": "fabc9d39b5cbd482a2ef",
@@ -11109,7 +11109,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "de",
-    "translation_last_attempt": "2026-12-24T02:12:18.166535+00:00"
+    "translation_last_attempt": "2026-12-24T09:10:35.868117+00:00"
   },
   {
     "id": "ea0d01d8d4066e612ed3",
@@ -11327,7 +11327,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "it",
-    "translation_last_attempt": "2026-12-24T02:12:42.384627+00:00"
+    "translation_last_attempt": "2026-12-24T09:11:00.878111+00:00"
   },
   {
     "id": "c59425840d9aa91ca50b",
@@ -11484,7 +11484,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "it",
-    "translation_last_attempt": "2026-12-24T02:12:58.637609+00:00"
+    "translation_last_attempt": "2026-12-24T09:11:18.270618+00:00"
   },
   {
     "id": "a300c689d044cf3b25c2",
@@ -11639,7 +11639,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "it",
-    "translation_last_attempt": "2026-12-24T02:13:07.601570+00:00"
+    "translation_last_attempt": "2026-12-24T09:11:27.943137+00:00"
   },
   {
     "id": "f7ff273bfbb0b490f257",
@@ -11732,7 +11732,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "fr",
-    "translation_last_attempt": "2026-12-24T02:13:20.624022+00:00",
+    "translation_last_attempt": "2026-12-24T09:11:41.865864+00:00",
     "alternate_sources": [
       {
         "source": "Journal des Femmes",
@@ -11844,7 +11844,7 @@
     "translation_status": "partial_or_fallback",
     "translated_to": "en",
     "source_detected_language": "fr",
-    "translation_last_attempt": "2026-12-24T02:13:33.302639+00:00"
+    "translation_last_attempt": "2026-12-24T09:11:55.432519+00:00"
   },
   {
     "id": "0151f2f853f6c3384fc6",
